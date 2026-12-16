@@ -1,0 +1,31 @@
+{
+    "model_name": "Solar Cell Microcrack Segmentation",
+    "dataset": "CSIR 20221008",
+    "task": "binary semantic segmentation",
+    "architecture": "UNet",
+    "input_channels": 1,
+    "image_size": 512,
+    "base_channels": 16,
+    "threshold": 0.7000000000000002,
+    "crack_annotation_colors_rgb": [
+        [
+            0,
+            255,
+            255
+        ],
+        [
+            255,
+            255,
+            255
+        ]
+    ],
+    "best_epoch": 29,
+    "best_validation_dice": 0.49744942552521376,
+    "held_out_test_metrics": {
+        "Dice": 0.5555877363567961,
+        "IoU": 0.38464623317159874,
+        "Precision": 0.5536482456267043,
+        "Recall": 0.5575408633557671
+    },
+    "normalization": "grayscale pixel values divided by 255"
+}
